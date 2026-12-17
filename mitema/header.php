@@ -8,20 +8,23 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
+<div class="pagina">
+
 <header class="site-header">
     <h1><a href="<?php echo esc_url( home_url( '/' ) ); ?>">
         <?php bloginfo( 'name' ); ?>
     </a></h1>
     <p><?php bloginfo( 'description' ); ?></p>
-    <nav class="site-nav" aria-label="Menú principal">
-        <?php
-        wp_nav_menu( array(
-            'theme_location' => 'principal',
-            'container'      => false,
-            'fallback_cb'    => false,
-        ) );
-        ?>
-    </nav>
 </header>
+
+<nav class="site-nav" aria-label="Menú principal">
+    <?php
+    wp_nav_menu( array(
+        'theme_location' => 'principal',
+        'container'      => false,
+        'fallback_cb'    => false,
+    ) );
+    ?>
+</nav>
 
 <main class="site-main">

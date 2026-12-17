@@ -1,5 +1,7 @@
 </main>
 
+<?php get_sidebar(); ?>
+
 <footer class="site-footer">
     <p><?php bloginfo( 'name' ); ?> · Hecho con WordPress</p>
     <?php
@@ -11,6 +13,8 @@
     ) );
     ?>
 </footer>
+
+</div>
 
 <?php wp_footer(); ?>
 </body>
