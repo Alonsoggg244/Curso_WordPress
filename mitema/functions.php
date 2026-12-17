@@ -21,5 +21,12 @@ function mitema_assets() {
         array(),
         wp_get_theme()->get( 'Version' )
     );
+    wp_enqueue_script(
+        'mitema-main',
+        get_template_directory_uri() . '/js/main.js',
+        array(),
+        wp_get_theme()->get( 'Version' ),
+        array( 'in_footer' => true )
+    );
 }
 add_action( 'wp_enqueue_scripts', 'mitema_assets' );
