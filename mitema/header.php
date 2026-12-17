@@ -13,6 +13,15 @@
         <?php bloginfo( 'name' ); ?>
     </a></h1>
     <p><?php bloginfo( 'description' ); ?></p>
+    <nav class="site-nav" aria-label="Menú principal">
+        <?php
+        wp_nav_menu( array(
+            'theme_location' => 'principal',
+            'container'      => false,
+            'fallback_cb'    => false,
+        ) );
+        ?>
+    </nav>
 </header>
 
 <main class="site-main">
